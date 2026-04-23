@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" id="main-html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radouane’s Farm | Œufs Beldi & Bio Maroc</title>
+    <meta name="description" content="Producteur d'œufs beldi 100% naturels au Maroc. Qualité supérieure, élevage en plein air. بيض بلدي طبيعي 100%">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --farm-green: #2D5A27;
+            --farm-brown: #6F4E37;
+            --farm-cream: #F9F7F2;
+        }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--farm-cream); }
+        .lang-ar { font-family: 'Amiri', serif; display: none; }
+        html[dir="rtl"] .lang-fr { display: none; }
+        html[dir="rtl"] .lang-ar { display: block; }
+        .bg-farm-green { background-color: var(--farm-green); }
+        .text-farm-green { color: var(--farm-green); }
+        .border-farm-green { border-color: var(--farm-green); }
+        .hero-overlay { background: rgba(0, 0, 0, 0.4); }
+        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background-color: #25d366; color: white; width: 60px; height: 60px; border-radius: 50px; text-align: center; font-size: 30px; box-shadow: 2px 2px 3px #999; z-index: 100; display: flex; align-items: center; justify-content: center; }
+    </style>
+</head>
+<body>
+
+    <!-- Language Switcher & Nav -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-farm-green">
+                Radouane’s Farm
+            </div>
+            <div class="hidden md:flex space-x-8 items-center font-semibold">
+                <a href="#home" class="hover:text-yellow-700 transition">Home</a>
+                <a href="#products" class="hover:text-yellow-700 transition">Products</a>
+                <a href="#method" class="hover:text-yellow-700 transition">Our Method</a>
+                <a href="#contact" class="hover:text-yellow-700 transition">Contact</a>
+                <button onclick="toggleLanguage()" class="bg-farm-green text-white px-4 py-1 rounded-full text-sm">
+                    <span class="lang-fr">العربية</span>
+                    <span class="lang-ar">Français</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-[80vh] flex items-center justify-center text-center text-white">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" class="w-full h-full object-cover" alt="Poultry Farm">
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+        <div class="relative z-10 px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                <span class="lang-fr">Œufs beldi 100% naturels – fraîcheur garantie</span>
+                <span class="lang-ar">بيض بلدي طبيعي 100% - جودة وطراوة مضمونة</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
+                <span class="lang-fr">De notre ferme à votre table, le meilleur goût du terroir marocain.</span>
+                <span class="lang-ar">من مزرعتنا إلى مائدتكم، أفضل مذاق للأصالة المغربية.</span>
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-farm-green hover:bg-green-800 text-white px-8 py-3 rounded-lg font-bold transition">
+                    <span class="lang-fr">Commander</span>
+                    <span class="lang-ar">اطلب الآن</span>
+                </a>
+                <a href="#products" class="bg-white text-farm-green hover:bg-gray-100 px-8 py-3 rounded-lg font-bold transition">
+                    <span class="lang-fr">Nos Produits</span>
+                    <span class="lang-ar">منتجاتنا</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 container mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-farm-green mb-6">
+                    <span class="lang-fr">À Propos de Radouane’s Farm</span>
+                    <span class="lang-ar">حول مزرعة رضوان</span>
+                </h2>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    <span class="lang-fr">Située au cœur du Maroc, notre ferme se consacre à l'élevage traditionnel de poules beldi. Notre mission est de fournir aux familles marocaines des œufs sains, sans produits chimiques, respectant le bien-être animal et l'environnement.</span>
+                    <span class="lang-ar">تقع مزرعتنا في قلب المغرب، وتتخصص في التربية التقليدية للدجاج البلدي. مهمتنا هي تزويد العائلات المغربية ببيض صحي، خالٍ من المواد الكيميائية، مع احترام رفاهية الحيوان والبيئة.</span>
+                </p>
+                <div class="grid grid-cols-3 gap-4 mt-8">
+                    <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                        <i class="fas fa-leaf text-2xl text-farm-green mb-2"></i>
+                        <p class="text-xs font-bold uppercase"><span class="lang-fr">100% Bio</span><span class="lang-ar">طبيعي 100%</span></p>
+                    </div>
+                    <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                        <i class="fas fa-certificate text-2xl text-farm-green mb-2"></i>
+                        <p class="text-xs font-bold uppercase"><span class="lang-fr">Qualité</span><span class="lang-ar">جودة عالية</span></p>
+                    </div>
+                    <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                        <i class="fas fa-truck text-2xl text-farm-green mb-2"></i>
+                        <p class="text-xs font-bold uppercase"><span class="lang-fr">Frais</span><span class="lang-ar">طري يومياً</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-xl">
+                <img src="https://images.unsplash.com/photo-1569251125219-c98f98363765?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fresh Eggs">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-farm-green mb-12">
+                <span class="lang-fr">Nos Produits Frais</span>
+                <span class="lang-ar">منتجاتنا الطازجة</span>
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="border border-gray-100 rounded-xl p-6 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1587486914762-8f5727724214?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover rounded-lg mb-4" alt="Beldi Eggs">
+                    <h3 class="text-xl font-bold mb-2"><span class="lang-fr">Œufs Beldi</span><span class="lang-ar">بيض بلدي</span></h3>
+                    <p class="text-gray-600 mb-4"><span class="lang-fr">Riches en nutriments, jaunes d'or naturels.</span><span class="lang-ar">غني بالعناصر الغذائية، صفار طبيعي.</span></p>
+                    <p class="font-bold text-farm-green"><span class="lang-fr">Contactez-nous pour le prix</span><span class="lang-ar">اتصلوا بنا لمعرفة الثمن</span></p>
+                </div>
+                <!-- Product 2 -->
+                <div class="border border-gray-100 rounded-xl p-6 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1598971861713-54ad16a7e72e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover rounded-lg mb-4" alt="Organic Eggs">
+                    <h3 class="text-xl font-bold mb-2"><span class="lang-fr">Œufs Bio</span><span class="lang-ar">بيض عضوي</span></h3>
+                    <p class="text-gray-600 mb-4"><span class="lang-fr">Certification bio, poules nourries aux grains.</span><span class="lang-ar">شهادة عضوية، تغذية حبوب طبيعية.</span></p>
+                    <p class="font-bold text-farm-green"><span class="lang-fr">Contactez-nous pour le prix</span><span class="lang-ar">اتصلوا بنا لمعرفة الثمن</span></p>
+                </div>
+                <!-- Product 3 -->
+                <div class="border border-gray-100 rounded-xl p-6 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover rounded-lg mb-4" alt="Farm Chicken">
+                    <h3 class="text-xl font-bold mb-2"><span class="lang-fr">Poulet Fermier</span><span class="lang-ar">دجاج بلدي</span></h3>
+                    <p class="text-gray-600 mb-4"><span class="lang-fr">Élevage en plein air, sans hormones.</span><span class="lang-ar">تربية حرة، خالية من الهرمونات.</span></p>
+                    <p class="font-bold text-farm-green"><span class="lang-fr">Contactez-nous pour le prix</span><span class="lang-ar">اتصلوا بنا لمعرفة الثمن</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Farming Method -->
+    <section id="method" class="py-16 bg-farm-green text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-8">
+                    <span class="lang-fr">Notre Méthode d'Élevage</span>
+                    <span class="lang-ar">طريقتنا في التربية</span>
+                </h2>
+                <ul class="space-y-4 text-left inline-block">
+                    <li class="flex items-center space-x-4">
+                        <i class="fas fa-check-circle text-yellow-500"></i>
+                        <span><span class="lang-fr">Poules en totale liberté (plein air)</span><span class="lang-ar">دجاج طليق في الهواء الطلق</span></span>
+                    </li>
+                    <li class="flex items-center space-x-4">
+                        <i class="fas fa-check-circle text-yellow-500"></i>
+                        <span><span class="lang-fr">Alimentation 100% naturelle et grains</span><span class="lang-ar">تغذية طبيعية 100% تعتمد على الحبوب</span></span>
+                    </li>
+                    <li class="flex items-center space-x-4">
+                        <i class="fas fa-check-circle text-yellow-500"></i>
+                        <span><span class="lang-fr">Aucun traitement chimique ni antibiotique</span><span class="lang-ar">خالٍ من المضادات الحيوية والمواد الكيميائية</span></span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-farm-green text-center mb-12">
+            <span class="lang-fr">Contactez-nous</span>
+            <span class="lang-ar">اتصل بنا</span>
+        </h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <form>
+                    <div class="mb-4">
+                        <label class="block text-sm font-bold mb-2"><span class="lang-fr">Nom</span><span class="lang-ar">الاسم</span></label>
+                        <input type="text" class="w-full p-3 border rounded-lg focus:outline-none focus:border-farm-green">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-bold mb-2">Téléphone</label>
+                        <input type="tel" class="w-full p-3 border rounded-lg focus:outline-none focus:border-farm-green">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-bold mb-2">Message</label>
+                        <textarea class="w-full p-3 border rounded-lg h-32"></textarea>
+                    </div>
+                    <button class="w-full bg-farm-green text-white py-3 rounded-lg font-bold hover:bg-green-800 transition">
+                        <span class="lang-fr">Envoyer</span><span class="lang-ar">إرسال</span>
+                    </button>
+                </form>
+            </div>
+            <div class="space-y-6">
+                <div class="flex items-center space-x-4">
+                    <div class="bg-farm-green text-white p-4 rounded-full"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <h4 class="font-bold">Phone</h4>
+                        <p>+212 6XX XX XX XX</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="bg-farm-green text-white p-4 rounded-full"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4 class="font-bold">Location</h4>
+                        <p>Région de Settat / Berrechid, Morocco</p>
+                    </div>
+                </div>
+                <!-- Dummy Map Integration -->
+                <div class="w-full h-64 bg-gray-200 rounded-lg overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106371.49474706915!2d-7.6693946!3d33.5722678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2f794c1d68364b%3A0x60098f6d8926955e!2sCasablanca!5e0!3m2!1sen!2sma!4v1680000000000!5m2!1sen!2sma" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-farm-green text-white py-8 text-center">
+        <p>&copy; 2023 Radouane’s Farm - All Rights Reserved.</p>
+        <p class="text-sm mt-2">Bio & Beldi Eggs Morocco | بيض بلدي حر</p>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/212600000000" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function toggleLanguage() {
+            const html = document.getElementById('main-html');
+            if (html.getAttribute('dir') === 'ltr') {
+                html.setAttribute('dir', 'rtl');
+                html.setAttribute('lang', 'ar');
+            } else {
+                html.setAttribute('dir', 'ltr');
+                html.setAttribute('lang', 'fr');
+            }
+        }
+    </script>
+</body>
+</html>
